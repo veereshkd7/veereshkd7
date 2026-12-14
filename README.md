@@ -17,9 +17,8 @@
 <p align="center">
   <strong>🔗 Connect:</strong> <a href="https://www.linkedin.com/in/veeresh-dodamani-4a47a6179">LinkedIn</a> · <a href="mailto:veereshdodamani00@gmail.com">Email</a> · <a href="https://github.com/veereshkd7">GitHub</a>
 </p>
-
 <p align="center">
-  <em>Building secure, maintainable backend applications and RESTful APIs with Java and Spring Boot.</em>
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Application Developer;Building secure, maintainable backend applications and RESTful APIs with Java and Spring Boot.&center=true&width=500&height=45" alt="Typing SVG" />
 </p>
 
 ---
