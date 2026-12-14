@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="[https://www.linkedin.com/in/veeresh-dodamani-4a47a6179](https://www.linkedin.com/in/veeresh-dodamani-4a47a6179)">
-    <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)" alt="LinkedIn" />
+    <img src="[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://w7.pngwing.com/pngs/642/372/png-transparent-link-in-logo-linkedin-logo-linkedin-icons-no-attribution-miscellaneous-blue-angle.png)" alt="LinkedIn" />
   </a>
   <a href="mailto:veereshdodamani00@gmail.com">
     <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
