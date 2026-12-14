@@ -26,7 +26,7 @@
 
 ## About Me
 
-I am a Bengaluru-based **Application Developer** with **2+ years of hands-on backend development experience**, currently contributing to national-scale digital infrastructure at **COEBCT, National Informatics Centre (NIC)** (engaged via Akiko Sherman Infotech Pvt. Ltd.).
+I am a Bengaluru-based **Application Developer** with **3+ years of hands-on backend development experience**, currently contributing to national-scale digital infrastructure at **COEBCT, National Informatics Centre (NIC)** (engaged via Akiko Sherman Infotech Pvt. Ltd.).
 
 * Specialize in designing, developing, and integrating **RESTful APIs** using **Java** and **Spring Boot**.
 * Experienced in building the backend and API layer for a **government blockchain ecosystem** with role-based access control via **Spring Security**.
