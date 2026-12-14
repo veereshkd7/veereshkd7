@@ -45,44 +45,6 @@ I am a Bengaluru-based **Application Developer** with **3+ years of hands-on bac
 
 ---
 
-## Professional Experience
-
-### Application Developer
-**COEBCT, National Informatics Centre (NIC)** — *Bengaluru, India*  
-*Engaged via Akiko Sherman Infotech Pvt. Ltd. | November 2023 – Present*
-
-> **Project:** Design and Development of a Unified Blockchain Framework for offering National Blockchain Services and building a National Blockchain Ecosystem.
-
-* **API Engineering:** Designed, developed, and integrated scalable **RESTful APIs** using **Java** and **Spring Boot**, prioritizing maintainability, performance, and clean contract adherence.
-* **Security & Access Control:** Implemented **Spring Security** to enforce role-based authentication and authorization across backend endpoints.
-* **Specification & Validation:** Reviewed API specifications and JSON request/response payloads, driving backend implementation and data validation.
-* **Quality Assurance:** Conducted comprehensive endpoint testing in **Postman** covering happy paths, edge cases, and structured error handling.
-* **Database Management:** Managed schemas, queries, and operational data workflows in **PostgreSQL** via **pgAdmin**.
-* **Version Control & Collaboration:** Collaborated across teams using **Git**, **GitHub**, and **OpenForge**.
-* **Infrastructure Exposure:** Containerized services with **Docker** and explored event-driven publish/subscribe workflows using **Apache Kafka**.
-
-**Key Highlights**
-* Consistently contributed to core project execution and on-time production releases.
-* Recognized by senior developers and project leads for code quality, reliability, and clear documentation.
-
----
-
-## Education
-
-**Bachelor of Engineering (B.E.) — Electronics and Instrumentation Engineering**  
-Basaveshwara Engineering College | *2017 – 2022*
-* **Academic Project:** *GPS and GSM Based Automatic Vehicle Control System in Restricted Zones* — Built a remote monitoring system enabling administrators to track vehicle status and trigger timely interventions.
-
----
-
-## Certifications
-
-* **Java Full Stack Certification** — Pentagon Space Institute, Bengaluru *(2022–2023)*
-* **Python Programming Workshop** — Week-long Intensive *(2020)*
-* **Electronic Assembly (Grade A)** — National Skill Development Corporation *(2020)*
-
----
-
 ## Core Strengths
 
 * Analytical problem-solving and strong attention to detail in API design and backend logic
