@@ -3,15 +3,19 @@
 </p>
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/veeresh-dodamani-4a47a6179](https://www.linkedin.com/in/veeresh-dodamani-4a47a6179)">
-    <img src="[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://w7.pngwing.com/pngs/642/372/png-transparent-link-in-logo-linkedin-logo-linkedin-icons-no-attribution-miscellaneous-blue-angle.png)" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/veeresh-dodamani-4a47a6179" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:veereshdodamani00@gmail.com">
-    <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="[https://github.com/veereshkd7](https://github.com/veereshkd7)">
-    <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
+  <a href="https://github.com/veereshkd7" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+</p>
+
+<p align="center">
+  <strong>🔗 Connect:</strong> <a href="https://www.linkedin.com/in/veeresh-dodamani-4a47a6179">LinkedIn</a> · <a href="mailto:veereshdodamani00@gmail.com">Email</a> · <a href="https://github.com/veereshkd7">GitHub</a>
 </p>
 
 <p align="center">
@@ -36,8 +40,8 @@ I am a Bengaluru-based **Application Developer** with **2+ years of hands-on bac
 | :--- | :--- |
 | **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python_(Basics)-3776AB?style=flat-square&logo=python&logoColor=white) |
 | **Backend & Testing** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=flat-square&logoColor=white) |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Spring Tool Suite](https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=flat-square&logo=spring&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logoColor=white) ![OpenForge](https://img.shields.io/badge/OpenForge-555555?style=flat-square&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Spring Tool Suite](https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=flat-square&logo=spring&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![OpenForge](https://img.shields.io/badge/OpenForge-555555?style=flat-square&logoColor=white) |
 | **Additional Exposure** | ![Docker](https://img.shields.io/badge/Docker_(Basics)-2496ED?style=flat-square&logo=docker&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka_(Basics)-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_(Basics)-FCC624?style=flat-square&logo=linux&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5_(Basics)-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3_(Basics)-1572B6?style=flat-square&logo=css3&logoColor=white) |
 
 ---
@@ -91,6 +95,6 @@ Basaveshwara Engineering College | *2017 – 2022*
 <p align="center">
   <strong>Open to connecting with fellow backend engineers and developers.</strong><br />
   <a href="mailto:veereshdodamani00@gmail.com">veereshdodamani00@gmail.com</a> ·
-  <a href="[https://www.linkedin.com/in/veeresh-dodamani-4a47a6179](https://www.linkedin.com/in/veeresh-dodamani-4a47a6179)">LinkedIn</a> ·
-  <a href="[https://github.com/veereshkd7](https://github.com/veereshkd7)">GitHub</a>
+  <a href="https://www.linkedin.com/in/veeresh-dodamani-4a47a6179">LinkedIn</a> ·
+  <a href="https://github.com/veereshkd7">GitHub</a>
 </p>
