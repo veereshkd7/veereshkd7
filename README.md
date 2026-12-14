@@ -1,168 +1,96 @@
-```{=html}
-<h1 align="center">
-```
-Hi 👋, I'm Veeresh Dodamani
-```{=html}
-</h1>
-```
-```{=html}
-<h3 align="center">
-```
-Application Developer \| Java Backend Developer
-```{=html}
-</h3>
-```
-```{=html}
 <p align="center">
-```
-Building maintainable backend applications and RESTful APIs with Java
-and Spring Boot.
-```{=html}
+  <img src="./banner.png" alt="Veeresh Dodamani - Application Developer | Java Backend Developer" width="100%" />
 </p>
-```
-```{=html}
+
 <p align="center">
-```
-`<a href="mailto:veereshdodamani00@gmail.com">`{=html}Email`</a>`{=html}
-· `<a href="YOUR_LINKEDIN_URL">`{=html}LinkedIn`</a>`{=html} ·
-`<a href="YOUR_GITHUB_PROFILE_URL">`{=html}GitHub`</a>`{=html}
-```{=html}
+  <a href="[https://www.linkedin.com/in/veeresh-dodamani-4a47a6179](https://www.linkedin.com/in/veeresh-dodamani-4a47a6179)">
+    <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)" alt="LinkedIn" />
+  </a>
+  <a href="mailto:veereshdodamani00@gmail.com">
+    <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
+  </a>
+  <a href="[https://github.com/veereshkd7](https://github.com/veereshkd7)">
+    <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
+  </a>
 </p>
-```
 
-------------------------------------------------------------------------
+<p align="center">
+  <em>Building secure, maintainable backend applications and RESTful APIs with Java and Spring Boot.</em>
+</p>
 
-## 👨‍💻 About Me
+---
 
--   Application Developer with **2+ years of hands-on backend
-    development experience**.
--   Currently working with **COEBCT, National Informatics Centre
-    (NIC)**, engaged via Akiko Sherman Infotech Pvt. Ltd.
--   Experienced in developing and integrating **RESTful APIs** using
-    Java and Spring Boot.
--   Worked on the backend/API layer of a government blockchain-related
-    project.
--   Interested in clean, maintainable code, secure APIs, and scalable
-    backend systems.
--   Comfortable reviewing API specifications and JSON request/response
-    structures.
+## About Me
 
-## 🧰 Technical Skills
+I am a Bengaluru-based **Application Developer** with **2+ years of hands-on backend development experience**, currently contributing to national-scale digital infrastructure at **COEBCT, National Informatics Centre (NIC)** (engaged via Akiko Sherman Infotech Pvt. Ltd.).
 
-**Programming Languages**
+* Specialize in designing, developing, and integrating **RESTful APIs** using **Java** and **Spring Boot**.
+* Experienced in building the backend and API layer for a **government blockchain ecosystem** with role-based access control via **Spring Security**.
+* Focused on clean architecture, strict API specification and JSON payload validation, database reliability, and thorough endpoint testing.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-Basics-3776AB?style=flat&logo=python&logoColor=white)
+---
 
-**Backend Development & API Testing**
+## Technical Skills
 
-![Spring
-Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Spring
-Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python_(Basics)-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Backend & Testing** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=flat-square&logoColor=white) |
+| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Spring Tool Suite](https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=flat-square&logo=spring&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logoColor=white) ![OpenForge](https://img.shields.io/badge/OpenForge-555555?style=flat-square&logoColor=white) |
+| **Additional Exposure** | ![Docker](https://img.shields.io/badge/Docker_(Basics)-2496ED?style=flat-square&logo=docker&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka_(Basics)-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_(Basics)-FCC624?style=flat-square&logo=linux&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5_(Basics)-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3_(Basics)-1572B6?style=flat-square&logo=css3&logoColor=white) |
 
-**Database**
+---
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-Database_Tool-336791?style=flat)
-
-**Tools & Collaboration**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS
-Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![STS](https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=flat&logo=spring&logoColor=white)
-![OpenForge](https://img.shields.io/badge/OpenForge-Collaboration-555555?style=flat)
-
-**Additional Exposure**
-
-![Docker](https://img.shields.io/badge/Docker-Basic_knowledge-2496ED?style=flat&logo=docker&logoColor=white)
-![Apache
-Kafka](https://img.shields.io/badge/Apache_Kafka-Basic_knowledge-231F20?style=flat&logo=apachekafka&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Basic_commands-FCC624?style=flat&logo=linux&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-Basics-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Basics-1572B6?style=flat&logo=css3&logoColor=white)
-
-## 💼 Professional Experience
+## Professional Experience
 
 ### Application Developer
+**COEBCT, National Informatics Centre (NIC)** — *Bengaluru, India*  
+*Engaged via Akiko Sherman Infotech Pvt. Ltd. | November 2023 – Present*
 
-**COEBCT, National Informatics Centre (NIC)**\
-*Engaged via Akiko Sherman Infotech Pvt. Ltd.*\
-**November 2023 -- Present**
+> **Project:** Design and Development of a Unified Blockchain Framework for offering National Blockchain Services and building a National Blockchain Ecosystem.
 
-**Project:** Design and Development of Unified Blockchain Framework for
-offering National Blockchain Services and creation of a Blockchain
-Ecosystem.
+* **API Engineering:** Designed, developed, and integrated scalable **RESTful APIs** using **Java** and **Spring Boot**, prioritizing maintainability, performance, and clean contract adherence.
+* **Security & Access Control:** Implemented **Spring Security** to enforce role-based authentication and authorization across backend endpoints.
+* **Specification & Validation:** Reviewed API specifications and JSON request/response payloads, driving backend implementation and data validation.
+* **Quality Assurance:** Conducted comprehensive endpoint testing in **Postman** covering happy paths, edge cases, and structured error handling.
+* **Database Management:** Managed schemas, queries, and operational data workflows in **PostgreSQL** via **pgAdmin**.
+* **Version Control & Collaboration:** Collaborated across teams using **Git**, **GitHub**, and **OpenForge**.
+* **Infrastructure Exposure:** Containerized services with **Docker** and explored event-driven publish/subscribe workflows using **Apache Kafka**.
 
--   Designed and developed RESTful APIs using Spring Boot, with
-    attention to performance, scalability, maintainability, and
-    integration requirements.
--   Implemented Spring Security for role-based API authentication and
-    authorization.
--   Contributed to the backend/API layer of a government
-    blockchain-related application, focusing on API development and
-    integration.
--   Reviewed API specifications and JSON request/response structures and
-    supported backend implementation and validation.
--   Tested API endpoints using Postman, including expected functionality
-    and error handling.
--   Worked with PostgreSQL through pgAdmin for schema-related tasks,
-    queries, and data management.
--   Used Git, GitHub, and OpenForge for version control and
-    collaborative development.
--   Gained hands-on exposure to Docker for containerizing simple
-    services and explored basic Kafka message publishing and
-    subscribing.
+**Key Highlights**
+* Consistently contributed to core project execution and on-time production releases.
+* Recognized by senior developers and project leads for code quality, reliability, and clear documentation.
 
-**Highlights** - Contributed to project execution and timely releases. -
-Received positive feedback from senior developers and project leads for
-code quality, reliability, and documentation.
+---
 
-## 🎓 Education
+## Education
 
-**B.E. in Electronics and Instrumentation Engineering**\
-Basaveshwara Engineering College \| 2017 -- 2022
+**Bachelor of Engineering (B.E.) — Electronics and Instrumentation Engineering**  
+Basaveshwara Engineering College | *2017 – 2022*
+* **Academic Project:** *GPS and GSM Based Automatic Vehicle Control System in Restricted Zones* — Built a remote monitoring system enabling administrators to track vehicle status and trigger timely interventions.
 
-**Academic Project:** GPS and GSM Based Automatic Vehicle Control System
-in the Restricted Zone\
-Developed a remote monitoring system to help administrators monitor
-status and take timely action.
+---
 
-## 📜 Certifications
+## Certifications
 
--   **Java Full Stack Certification** --- Pentagon Space Institute,
-    Bangalore (2022--2023)
--   **Week-long Workshop on Python Programming** (2020)
--   **National Skill Development Corporation -- Electronic Assembly,
-    Grade A** (2020)
+* **Java Full Stack Certification** — Pentagon Space Institute, Bengaluru *(2022–2023)*
+* **Python Programming Workshop** — Week-long Intensive *(2020)*
+* **Electronic Assembly (Grade A)** — National Skill Development Corporation *(2020)*
 
-## 🤝 Professional Strengths
+---
 
--   Problem-solving and analytical thinking
--   Attention to detail in API design and backend logic
--   Communication and cross-functional collaboration
--   Adaptability and willingness to learn
--   Time management and delivery focus
--   SDLC understanding and proactive issue identification
+## Core Strengths
 
-## 📫 Connect With Me
+* Analytical problem-solving and strong attention to detail in API design and backend logic
+* Clear technical communication and cross-functional team collaboration
+* Solid SDLC grounding, proactive issue identification, and dependable delivery focus
 
--   **Email:** <veereshdodamani00@gmail.com>
--   **LinkedIn:** [Add your LinkedIn profile](YOUR_LINKEDIN_URL)
--   **GitHub:** [Add your GitHub profile](YOUR_GITHUB_PROFILE_URL)
+---
 
-------------------------------------------------------------------------
-
-```{=html}
 <p align="center">
-```
-`<i>`{=html}Always learning, improving, and building reliable backend
-solutions.`</i>`{=html}
-```{=html}
+  <strong>Open to connecting with fellow backend engineers and developers.</strong><br />
+  <a href="mailto:veereshdodamani00@gmail.com">veereshdodamani00@gmail.com</a> ·
+  <a href="[https://www.linkedin.com/in/veeresh-dodamani-4a47a6179](https://www.linkedin.com/in/veeresh-dodamani-4a47a6179)">LinkedIn</a> ·
+  <a href="[https://github.com/veereshkd7](https://github.com/veereshkd7)">GitHub</a>
 </p>
-```
